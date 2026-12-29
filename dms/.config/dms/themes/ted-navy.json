@@ -1,0 +1,23 @@
+{
+  "name": "ted-navy",
+  "primary": "#6fb3d2",
+  "primaryText": "#061229",
+  "primaryContainer": "#2a3448",
+  "secondary": "#d381c3",
+  "surface": "#061229",
+  "surfaceText": "#b8bbc2",
+  "surfaceVariant": "#2a3448",
+  "surfaceVariantText": "#dbdde0",
+  "surfaceTint": "#6fb3d2",
+  "background": "#061229",
+  "backgroundText": "#b8bbc2",
+  "outline": "#717885",
+  "surfaceContainerLowest": "#040d1e",
+  "surfaceContainerLow": "#0f1a32",
+  "surfaceContainer": "#18233a",
+  "surfaceContainerHigh": "#2a3448",
+  "surfaceContainerHighest": "#3b4557",
+  "error": "#fb0120",
+  "warning": "#fda331",
+  "info": "#76c7b7"
+}

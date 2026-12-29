@@ -12,7 +12,7 @@ input {
 }
 
 output "eDP-1" {
-  mode "3027x1920"   // As the refresh rate is omitted, niri will pick the highest refresh rate
+  mode "3072x1920"   // As the refresh rate is omitted, niri will pick the highest refresh rate
   scale 2
   transform "normal"
 }
@@ -35,8 +35,9 @@ layout {
   // `draw-border-with-background`.
 
   focus-ring {
-    width 3
-    active-color "#a8b665"
+    off
+    //width 3
+    //active-color "#6fb3d2"
   }
   border {
     off
@@ -85,8 +86,20 @@ window-rule {
 
 // Set rounded corners
 window-rule {
-  geometry-corner-radius 10
+  geometry-corner-radius 4
   clip-to-geometry true
+}
+
+window-rule {
+    match app-id="^kitty$"
+    background-effect {
+        blur true
+    }
+}
+
+// Black shortcut cheatsheet 
+hotkey-overlay {
+    skip-at-startup
 }
 
 binds {
@@ -95,7 +108,7 @@ binds {
   Mod+T hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
   Mod+Space { spawn "dms" "ipc" "call" "spotlight-bar" "open"; }
   Mod+E { spawn "kitty" "ranger"; }
-  Mod+B hotkey-overlay-title="Open browser: firefox" { spawn "firefox"; }
+  Mod+B hotkey-overlay-title="Open browser: brave" { spawn "brave-origin"; }
 
   XF86AudioMicMute     allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
 
